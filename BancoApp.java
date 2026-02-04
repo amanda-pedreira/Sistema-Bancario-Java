@@ -2,7 +2,7 @@ package banco;
 
 import java.util.Scanner;
 
-public class BancoMain {
+public class BancoApp {
 
     static int limite = 100;
 
